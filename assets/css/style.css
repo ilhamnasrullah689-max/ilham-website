@@ -1,0 +1,109 @@
+body{
+  margin:0;
+  font-family:"Segoe UI", Arial, sans-serif;
+  background:#FFFFF0;
+  color:#000;
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+header{
+  text-align:center;
+  padding:30px 10px 0;
+}
+
+h1{
+  margin:0;
+  font-weight:700;
+}
+
+/* Layout */
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:40px;
+  padding:25px;
+}
+
+/* Kiri */
+.left-side{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:15px;
+}
+
+.grid{
+  width:320px;
+  height:240px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  grid-template-rows:1fr 1fr;
+  gap:10px;
+}
+
+.box{
+  background:#fff;
+  border-radius:12px;
+  padding:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,.15);
+  transition:.4s ease;
+  opacity:.9;
+}
+
+.box h2{
+  margin:0 0 6px;
+  font-size:15px;
+  font-weight:600;
+}
+
+.box p{
+  font-size:13px;
+}
+
+.active{
+  transform:scale(1.1);
+  opacity:1;
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+/* Kanan */
+.right-side{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.photo img{
+  width:300px;
+  height:240px;
+  object-fit:cover;
+  border-radius:15px;
+  box-shadow:0 4px 12px rgba(0,0,0,.25);
+}
+
+/* Spotify */
+.spotify-center{
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+/* Footer */
+footer{
+  margin-top:auto;
+  padding:60px 0;
+  text-align:center;
+  font-weight:600;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .container{
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+  }
+}
